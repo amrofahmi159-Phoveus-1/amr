@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayjay D. Dinero | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0f0e17;
+      color: #fffffe;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #0f0e17;
+    }
+
+    header h1 {
+      font-size: 22px;
+      color: #fffffe;
+    }
+
+    nav a {
+      color: #fffffe;
+      margin-left: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #a786ff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 10%;
+    }
+
+    .hero img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid #a786ff;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      color: #fffffe;
+    }
+
+    .hero p {
+      color: #a7a9be;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background: #a786ff;
+      color: #0f0e17;
+      padding: 10px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .about {
+      text-align: center;
+      padding: 60px 10%;
+      background: #16151f;
+    }
+
+    .about h3 {
+      color: #fffffe;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .about p {
+      color: #a7a9be;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      margin-top: 30px;
+      gap: 30px;
+    }
+
+    .stat {
+      background: #1a1924;
+      padding: 20px 30px;
+      border-radius: 8px;
+    }
+
+    .stat h4 {
+      color: #a786ff;
+      font-size: 24px;
+    }
+
+    .stat p {
+      color: #a7a9be;
+      font-size: 14px;
+    }
+
+    .services {
+      text-align: center;
+      padding: 60px 10%;
+    }
+
+    .services h3 {
+      font-size: 26px;
+      margin-bottom: 30px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .service {
+      background: #1a1924;
+      padding: 25px;
+      border-radius: 8px;
+      text-align: left;
+    }
+
+    .service h4 {
+      color: #a786ff;
+      margin-bottom: 10px;
+    }
+
+    .service p {
+      color: #a7a9be;
+      font-size: 14px;
+    }
+
+    .projects {
+      text-align: center;
+      padding: 60px 10%;
+      background: #16151f;
+    }
+
+    .projects h3 {
+      margin-bottom: 30px;
+      font-size: 26px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background: #1a1924;
+      border-radius: 8px;
+      padding: 15px;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .project h4 {
+      color: #a786ff;
+    }
+
+    .contact {
+      text-align: center;
+      padding: 60px 10%;
+    }
+
+    .contact h3 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .contact form {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      border: none;
+      background: #1a1924;
+      color: #fffffe;
+    }
+
+    .contact button {
+      background: #a786ff;
+      color: #0f0e17;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10%;
+      background: #0f0e17;
+      color: #a7a9be;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jayjay Dinero</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Projects</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="WhatsApp Image 2025-10-21 at 5.28.11 PM.jpeg" alt="Profile" />
+    <h2>Jayjay D. Dinero</h2>
+    <p>Web Developer & Designer</p>
+    <a href="#" class="btn">Download CV</a>
+  </section>
+
+  <section class="about">
+    <h3>About Me</h3>
+    <p>
+      I am a passionate web developer with over 5 years of experience creating modern and responsive websites.
+    </p>
+    <div class="stats">
+      <div class="stat">
+        <h4>5+</h4>
+        <p>Years Experience</p>
+      </div>
+      <div class="stat">
+        <h4>120+</h4>
+        <p>Projects Completed</p>
+      </div>
+      <div class="stat">
+        <h4>30+</h4>
+        <p>Happy Clients</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+    <h3>My Services</h3>
+    <div class="service-grid">
+      <div class="service">
+        <h4>Web Development</h4>
+        <p>Building responsive and modern websites using the latest technologies.</p>
+      </div>
+      <div class="service">
+        <h4>UI/UX Design</h4>
+        <p>Creating intuitive user interfaces and experiences for web and mobile.</p>
+      </div>
+      <div class="service">
+        <h4>SEO Optimization</h4>
+        <p>Improving website visibility and search ranking on major search engines.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects">
+    <h3>Featured Projects</h3>
+    <div class="project-grid">
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Project 1">
+        <h4>Portfolio Website</h4>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Project 2">
+        <h4>Streaming Platform</h4>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/300x200" alt="Project 3">
+        <h4>Delivery App</h4>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h3>Contact Me</h3>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Jayjay D. Dinero. All rights reserved.</p>
+  </footer>
+</body>
+</html>
